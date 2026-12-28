@@ -1,0 +1,27 @@
+export const Theme = {
+  name: "Nebula",
+  colors: {
+    primary: 0x7c3aed,
+    success: 0x22c55e,
+    warning: 0xf59e0b,
+    danger: 0xef4444,
+    info: 0x06b6d4,
+    neutral: 0x2b2d31,
+  },
+  emojis: {
+    logo: "🌌",
+    success: "✓",
+    warning: "⚠",
+    error: "✕",
+    loading: "◌",
+    shield: "🛡",
+    ai: "✧",
+    ticket: "🎫",
+    analytics: "▥",
+    community: "♧",
+    settings: "⚙",
+    rocket: "↗",
+    module: "◇",
+  },
+  footer: "Starlight Serenade",
+} as const;
