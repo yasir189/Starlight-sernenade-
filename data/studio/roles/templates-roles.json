@@ -1,0 +1,1595 @@
+{
+  "schema": 1,
+  "kind": "roles",
+  "id": "templates-roles-1798460483768",
+  "name": "Templates Roles",
+  "vibe": "Exported",
+  "accent": "#5b6cff",
+  "categories": [],
+  "roles": [
+    {
+      "name": ".",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "🔐",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "¥",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "discord.gg/ecity",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "saku",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "49216"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Fallen AngeL 𐙚",
+      "colorHex": "#9bb1ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".       Supreme Authority !",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "test",
+      "colorHex": "#9bb1ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1099650048128"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Automod",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "VC Banned",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Chat Banned",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Valorant",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Gaming Pings",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Extra Games",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Soundboard.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "39582418599936"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Among us",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". GTA V !",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". BGMI !",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Free Fire !",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". CODM !",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Minecraft !",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Gwy Perms ?!",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Jailed",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Bump",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Ticket",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "cxud gaya guru 😭",
+      "colorHex": "#ed4245",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "2222085186637377"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". PfP Upload Access",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "gif.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "16384"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "nick.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "67108864"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "ext.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "137439215680"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "pfp.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "media.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "32768"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Aashiqui Family !? 、",
+      "colorHex": "#9e6bff",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Botz、",
+      "colorHex": "#ffffff",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "137439264832"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". music Botz !?",
+      "colorHex": "#d100ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "321194900644672"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". in vc",
+      "colorHex": "#f3c8ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ / . Announcement Ping !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ / . Vc Revival Gang !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ / . Chat Revival Gang !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /﹒finding",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /﹒broken",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /﹒taken",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /﹒single",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /-18",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /+18",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /they.them",
+      "colorHex": "#9eb9d8",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /he.him",
+      "colorHex": "#335fff",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ /she.her",
+      "colorHex": "#fd7bdc",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Unverified Girls",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Certified Cuties",
+      "colorHex": "#ff5dd6",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "proud lesbo",
+      "colorHex": "#ff5dd6",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Starlight Acolyte  10 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Lunar Envoy  20 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Astral Adept  30 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Celestial Scribe  40 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Moonlit Seer  50 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Cosmic Herald  60 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Ethereal Warden 70 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Nebula Oracle  80 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Astral Sovereign  90 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "💫 : Celestial Ascendant  100 !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹒GemS !?",
+      "colorHex": "#9100ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~/ . Artist",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~/ . Melodist",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~/ . Spotify",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Friend .!!",
+      "colorHex": "#000491",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Vipzz !!",
+      "colorHex": "#ffc932",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Special Ones 💫",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". The og !?",
+      "colorHex": "#5429a3",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "137506373696"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".  Team  !?",
+      "colorHex": "#00f5ff",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Celestial Warrior !?",
+      "colorHex": "#7c3aed",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Celestial wings !?",
+      "colorHex": "#be185d",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Moonlit Empress .",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Cryptic Lover",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Chaos Queen .",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Dark Lord",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "King of Fallen",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Inferno Lord",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". RedBull ™",
+      "colorHex": "#d7342a",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Throne of Misery",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Divine Ember .",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Obsidian Knight",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Queens .",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Sinful Monarch",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Eclipse .",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Crowned .",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Deathborn Sovereign",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Gaming Amber",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Gaming Astral",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "♡ Forever Us",
+      "colorHex": "#ff0004",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Gaming Zenith",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".     Crown holder ₊˚⊹",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Gaming Mythic",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Aqua Mermaids !? 🐚",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Gaming Lunar",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".      Apsara !?",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Gaming Eternal",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Supreme !!",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Baddie ﹒𓂃",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". King of asgard    ꤪꤨꤪ",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Queen of asgard 🪽",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Name is enough !?",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Dead Paradox !?",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹒ Monarch、ᥫ᭡️﹒𓂃",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".             DeaD~LorD             †",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Drama Queenz﹑",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".     Batman  ₊˚⊹",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".   To hot to handle !?",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Lady~Boss 〴",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹒The angel、༢﹒𓂃",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Girl Owner  !!",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹒﹟﹒Star Of The Week  !?",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Luvyie's special",
+      "colorHex": "#4cadd0",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Big~BoSS 〴",
+      "colorHex": "#ffffff",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Trial Gaming Mod",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Gaming Mod",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Gaming Supervisor",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Trial Hangout Mod",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~  Hangout Mod",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Hangout Supervisor",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "39582467883776"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Trial Chat Mod",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~  Chat Mod",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Chat Supervisor",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1237018077248"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Support Team",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Ticket Managment Team",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Trial Management",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "67174529"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Authority 🐦‍🔥",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "392663206843073"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "~ Above All",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1166174351377985"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".  RULERZ  !?",
+      "colorHex": "#00a900",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "ʏᴀsʜ's qt",
+      "colorHex": "#ff30e7",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Cutest Owner !",
+      "colorHex": "#5703ff",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". सरपंच || प्रधान जी !?",
+      "colorHex": "#ffb600",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "137438954048"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".       Untouchable     †",
+      "colorHex": "#f5f4f8",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟ . Pink .",
+      "colorHex": "#e91e63",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟ . Cyan .",
+      "colorHex": "#00f6ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟. Orange .",
+      "colorHex": "#ec6316",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟. Green .",
+      "colorHex": "#00a603",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟. Blue .",
+      "colorHex": "#0000ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟. Yellow .",
+      "colorHex": "#f1c40f",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟ . Red .",
+      "colorHex": "#ff0008",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟. White .",
+      "colorHex": "#ffffff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟ Premium Hex  . 7",
+      "colorHex": "#00d6c4",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟Premium Hex  . 6",
+      "colorHex": "#ffbebe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟  Premium Hex  . 5",
+      "colorHex": "#34bb4e",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟ Premium Hex  . 4",
+      "colorHex": "#955efb",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟ Premium Hex  . 3",
+      "colorHex": "#c35e00",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟  Premium Hex  . 2",
+      "colorHex": "#40002d",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹟Premium Hex  . 1",
+      "colorHex": "#ffffff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Itz My Birthday",
+      "colorHex": "#ff00ad",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "🍷",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1099608097280"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". Try To N3ke bby !?",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "🐦‍🔥",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8864262206259153"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ". $ .",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "gif.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "16384"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    }
+  ]
+}

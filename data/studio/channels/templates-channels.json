@@ -1,0 +1,556 @@
+{
+  "schema": 1,
+  "kind": "channels",
+  "id": "templates-channels-1798460477854",
+  "name": "Templates Channels",
+  "vibe": "Exported",
+  "accent": "#5b6cff",
+  "categories": [
+    {
+      "name": "Uncategorized",
+      "channels": [
+        {
+          "name": "moderators-only",
+          "type": "text"
+        },
+        {
+          "name": "toxic",
+          "type": "text"
+        },
+        {
+          "name": "﹒event-rules﹐",
+          "type": "text"
+        },
+        {
+          "name": "﹒gg／ecity𓍯",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": ".🧃 .                       Important !?",
+      "channels": [
+        {
+          "name": "⧉﹒law﹒",
+          "type": "text"
+        },
+        {
+          "name": ". Owner Vc 🦕",
+          "type": "voice"
+        },
+        {
+          "name": "﹒supporters﹒ꨄ",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": ".🧃  .                       Event & Giveaways  !?",
+      "channels": [
+        {
+          "name": "﹒†﹒boost﹒⟡",
+          "type": "text"
+        },
+        {
+          "name": "﹒self﹒roles﹒﹗",
+          "type": "text"
+        },
+        {
+          "name": "﹒promo¹﹒۶ৎ",
+          "type": "text"
+        },
+        {
+          "name": "﹒promo²﹒۶ৎ",
+          "type": "text"
+        },
+        {
+          "name": "・﹒🥂﹒gwyz¹﹒𓂃",
+          "type": "text"
+        },
+        {
+          "name": "・﹒🥂﹒gwyz²﹒𓂃",
+          "type": "text"
+        },
+        {
+          "name": "promo-info",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": ".🧃  .                      Staff Apply & Perks          ‹1",
+      "channels": [
+        {
+          "name": "﹒⪩﹒staff-perks﹒⪨",
+          "type": "text"
+        },
+        {
+          "name": "﹒apply-for-staff﹐",
+          "type": "text"
+        },
+        {
+          "name": "・💌、tickets﹒⪨",
+          "type": "text"
+        },
+        {
+          "name": "۶ৎ﹒premium-hex﹒۶ৎ﹒",
+          "type": "text"
+        },
+        {
+          "name": "﹒␥﹒vouches",
+          "type": "text"
+        },
+        {
+          "name": "❀・proof◞",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": ".🧃 .                       Social  ﹒‹𝟥 !",
+      "channels": [
+        {
+          "name": "﹒chat﹒𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒media﹒ゃ﹒🧃",
+          "type": "text"
+        },
+        {
+          "name": "❄️﹒cmdz﹒۶ৎ",
+          "type": "text"
+        },
+        {
+          "name": "🕊️﹒shayari﹒♡！",
+          "type": "text"
+        },
+        {
+          "name": "𐙚﹒lvl-up﹒",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": ".🧃.  Managment Area !?",
+      "channels": [
+        {
+          "name": ". Managment Vc",
+          "type": "voice"
+        },
+        {
+          "name": "managment-chat",
+          "type": "text"
+        },
+        {
+          "name": "managment-cmd",
+          "type": "text"
+        },
+        {
+          "name": "leaderboards",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": ".🧃.                       Jamming ﹒‹𝟥 !",
+      "channels": [
+        {
+          "name": ". Singing Vc",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": ".🧃 .                        VC's  ﹒‹𝟥 !",
+      "channels": [
+        {
+          "name": "🎙️・vc・rules",
+          "type": "text"
+        },
+        {
+          "name": ". 🌨️﹒Hangout . 1",
+          "type": "voice"
+        },
+        {
+          "name": "verify-girls",
+          "type": "text"
+        },
+        {
+          "name": ". 🌨️﹒Hangout . 2",
+          "type": "voice"
+        },
+        {
+          "name": ". 🌨️﹒Hangout . 3",
+          "type": "voice"
+        },
+        {
+          "name": ". 🌨️﹒Hangout . 4",
+          "type": "voice"
+        },
+        {
+          "name": ". Verification Vc",
+          "type": "voice"
+        },
+        {
+          "name": ". Toxic Vc {No Moderation}",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": ".🧃  .                       J2C",
+      "channels": [
+        {
+          "name": "✨、interface",
+          "type": "text"
+        },
+        {
+          "name": "・Create﹒Your  Vc  ‹！",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": ".🧃                               .Duo Vcs﹒ ！",
+      "channels": [
+        {
+          "name": "﹒Duo﹒¹",
+          "type": "voice"
+        },
+        {
+          "name": "﹒Duo﹒²",
+          "type": "voice"
+        },
+        {
+          "name": "﹒Duo﹒³",
+          "type": "voice"
+        },
+        {
+          "name": "﹒Duo﹒⁴",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": ".🧃                 .Gaming Catagory  ﹒‹𝟥 ！",
+      "channels": [
+        {
+          "name": "𐙚﹒gaming-annc",
+          "type": "text"
+        },
+        {
+          "name": "𐙚 Minecraft﹒",
+          "type": "voice"
+        },
+        {
+          "name": "ㆍgaming-chat",
+          "type": "text"
+        },
+        {
+          "name": "𐙚 Free Fire﹒",
+          "type": "voice"
+        },
+        {
+          "name": "𐙚 Valorant﹒",
+          "type": "voice"
+        },
+        {
+          "name": "𐙚 Among us﹒",
+          "type": "voice"
+        },
+        {
+          "name": "𐙚 BGMI﹒",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": ".🧃                              .Music  ﹒‹𝟥 ！",
+      "channels": [
+        {
+          "name": ".    Music¹",
+          "type": "voice"
+        },
+        {
+          "name": "﹒music﹒cmnd゛ˎˊ˗",
+          "type": "text"
+        },
+        {
+          "name": ".    Music²",
+          "type": "voice"
+        },
+        {
+          "name": "﹒music﹒rq゛ˎˊ˗",
+          "type": "text"
+        },
+        {
+          "name": ".    Music³",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": ".🧃                              .Games  ﹒‹𝟥 ！",
+      "channels": [
+        {
+          "name": "🧃﹒owo﹒۶ৎ",
+          "type": "text"
+        },
+        {
+          "name": "🧃﹒poke﹒۶ৎ",
+          "type": "text"
+        },
+        {
+          "name": "🧃﹒ship﹒۶ৎ",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "ᵎᵎ                              .pfp acces  ﹒‹𝟥 ！",
+      "channels": [
+        {
+          "name": "𐙚₊ㆍboys-pfp﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "𐙚₊ㆍcouples-pfp﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "𐙚₊ㆍbanners﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "𐙚₊ㆍgirls-pfp﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒pfp-acces﹒🦋𓂃",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "𓂃 ﹒fam Access 、𓂃༊",
+      "channels": [
+        {
+          "name": "𓂃﹒fam﹒Vc、☕𓂃",
+          "type": "voice"
+        },
+        {
+          "name": "﹒fam﹒rulez﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒fam﹒mailz﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒fam﹒gwyz﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒fam﹒chat﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒fam﹒leave﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒fam﹒hire﹒🦋𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒fam﹒blacklist﹒🦋𓂃",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "Staff Chat Hub",
+      "channels": [
+        {
+          "name": "chat-annc",
+          "type": "text"
+        },
+        {
+          "name": "Meeting Vc",
+          "type": "voice"
+        },
+        {
+          "name": "chat-mod-hub",
+          "type": "text"
+        },
+        {
+          "name": "chat-activity",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "Staff Hangout Hub",
+      "channels": [
+        {
+          "name": "hangout-annc",
+          "type": "text"
+        },
+        {
+          "name": "Meeting Vc",
+          "type": "voice"
+        },
+        {
+          "name": "hangout-mod-hub",
+          "type": "text"
+        },
+        {
+          "name": "hangout-activity",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "jail",
+      "channels": [
+        {
+          "name": "jail",
+          "type": "text"
+        },
+        {
+          "name": "jail-logs",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "ᵎᵎ                                        ִֶָ 𓂃 ༯",
+      "channels": []
+    },
+    {
+      "name": "Ticket Open",
+      "channels": []
+    },
+    {
+      "name": "Staff Apply Ticket !?",
+      "channels": []
+    },
+    {
+      "name": "Server Promo",
+      "channels": []
+    },
+    {
+      "name": "Ticket Close",
+      "channels": []
+    },
+    {
+      "name": "zx",
+      "channels": [
+        {
+          "name": "﹒owner﹒chat﹒‹³³³",
+          "type": "text"
+        },
+        {
+          "name": "bot-testing",
+          "type": "text"
+        },
+        {
+          "name": "bump",
+          "type": "text"
+        },
+        {
+          "name": "moderator-only",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "𓂃                             logs",
+      "channels": [
+        {
+          "name": "ticket-logs",
+          "type": "text"
+        },
+        {
+          "name": "ban-unban-logs",
+          "type": "text"
+        },
+        {
+          "name": "message_logs",
+          "type": "text"
+        },
+        {
+          "name": "channel-logs",
+          "type": "text"
+        },
+        {
+          "name": "join-leave-logs",
+          "type": "text"
+        },
+        {
+          "name": "role-logs",
+          "type": "text"
+        },
+        {
+          "name": "server-logs",
+          "type": "text"
+        },
+        {
+          "name": "member-update",
+          "type": "text"
+        },
+        {
+          "name": "mod-logs",
+          "type": "text"
+        },
+        {
+          "name": "spam-logs",
+          "type": "text"
+        },
+        {
+          "name": "antinuke-logs",
+          "type": "text"
+        },
+        {
+          "name": "wick-mod-logs",
+          "type": "text"
+        },
+        {
+          "name": "wick-logs",
+          "type": "text"
+        },
+        {
+          "name": "vc-logs",
+          "type": "text"
+        },
+        {
+          "name": "dc-logs",
+          "type": "text"
+        },
+        {
+          "name": "snapshot-logs",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "﹒G A T E W A Y    ࿐",
+      "channels": [
+        {
+          "name": "demonix-memories",
+          "type": "text"
+        },
+        {
+          "name": "demonix-memories",
+          "type": "text"
+        },
+        {
+          "name": "demonix-memories",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "roles": []
+}

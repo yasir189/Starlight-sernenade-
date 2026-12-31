@@ -1,0 +1,351 @@
+{
+  "schema": 1,
+  "kind": "channels",
+  "id": "on-maintainance-channels-1798460372869",
+  "name": "ON MAINTAINANCE Channels",
+  "vibe": "Exported",
+  "accent": "#5b6cff",
+  "categories": [
+    {
+      "name": "Uncategorized",
+      "channels": [
+        {
+          "name": "welcome",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "⯎₊ ˚  ‧ ˳ ᯓᡣ𐭩 click me ------------------------",
+      "channels": [
+        {
+          "name": "×︰꒱︰click-me",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "⯎₊ ˚  ‧ ˳ ᯓᡣ𐭩-------------------------------",
+      "channels": [
+        {
+          "name": "✧﹐rules﹒☁﹒",
+          "type": "text"
+        },
+        {
+          "name": "﹙❄﹚﹐events﹒ᶻz",
+          "type": "text"
+        },
+        {
+          "name": "⪩﹕💌・collabs",
+          "type": "text"
+        },
+        {
+          "name": "↷﹒☃ᵎ﹒announcement",
+          "type": "text"
+        },
+        {
+          "name": "♡、🦋﹒⪨﹕hexx",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "⯎₊ ˚  ‧ ˳ ᯓᡣ𐭩 chat------------------------",
+      "channels": [
+        {
+          "name": "﹒chat﹒𓂃",
+          "type": "text"
+        },
+        {
+          "name": "﹒﹏﹒media﹐✦",
+          "type": "text"
+        },
+        {
+          "name": "﹒✦﹐poetry﹙🙌🏻﹚",
+          "type": "text"
+        },
+        {
+          "name": "⪩﹕💌・arts-corner",
+          "type": "text"
+        },
+        {
+          "name": "⋋﹒🎀﹐bots",
+          "type": "text"
+        },
+        {
+          "name": "↷﹒lvls﹒",
+          "type": "text"
+        },
+        {
+          "name": "☒﹒☽₊﹒head-only",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "⯎     ﾟ two ₊ ⁞     𝜗𝜚------------------",
+      "channels": [
+        {
+          "name": "﹒✦﹐mailbox﹙🎐﹚",
+          "type": "text"
+        },
+        {
+          "name": "↷﹒☕ᵎ﹒richzz",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "⯎     ﾟ four ₊⁞     𝜗𝜚------------------------",
+      "channels": [
+        {
+          "name": "﹒🧊﹒req﹐︵",
+          "type": "text"
+        },
+        {
+          "name": "﹒✧﹒🌷﹔gws",
+          "type": "text"
+        },
+        {
+          "name": "♡、🦋﹒⪨﹕vouch",
+          "type": "text"
+        },
+        {
+          "name": "⌗﹔long﹒🌨",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "⯎₊ ˚  ‧ ˳ ᯓᡣ𐭩 tickets.-----------------------",
+      "channels": [
+        {
+          "name": "↷﹒🎐ᵎ﹒vouch",
+          "type": "text"
+        },
+        {
+          "name": "⊂⊃﹒proofs﹐ꜝ﹒",
+          "type": "text"
+        },
+        {
+          "name": "・tickets◝🎀◞",
+          "type": "text"
+        },
+        {
+          "name": "closed-0002",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "⯎     ﾟ six ₊⁞     𝜗𝜚-----------------------------",
+      "channels": [
+        {
+          "name": "°♡Lish kis leash♡°",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": "⯎     ﾟ seven ₊⁞   𝜗𝜚-----------------------------",
+      "channels": [
+        {
+          "name": "♡．ctrl﹒vc",
+          "type": "text"
+        },
+        {
+          "name": "↷﹒General Vc﹒",
+          "type": "voice"
+        },
+        {
+          "name": "✧﹒j2c",
+          "type": "voice"
+        },
+        {
+          "name": "↷﹒Duo﹒",
+          "type": "voice"
+        },
+        {
+          "name": "↷﹒Duo²﹒",
+          "type": "voice"
+        }
+      ]
+    },
+    {
+      "name": "⯎₊ ˚  ‧ ˳ ᯓᡣ𐭩GAMES.--------------------------",
+      "channels": [
+        {
+          "name": "✧﹒✽﹒owo",
+          "type": "text"
+        },
+        {
+          "name": "☒﹒☽₊﹒poketwo",
+          "type": "text"
+        },
+        {
+          "name": "✧﹒✽﹒dank-memer",
+          "type": "text"
+        },
+        {
+          "name": "✧﹒✽﹒anime-cards",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": ".MODERATION𓂃𝜗𝜚-----------------------------",
+      "channels": [
+        {
+          "name": "﹒staff﹒mail",
+          "type": "text"
+        },
+        {
+          "name": "﹒Staff﹒Vc",
+          "type": "voice"
+        },
+        {
+          "name": "﹒staff﹒rules",
+          "type": "text"
+        },
+        {
+          "name": "﹒staff﹒roleinfo",
+          "type": "text"
+        },
+        {
+          "name": "﹒demo﹒promo",
+          "type": "text"
+        },
+        {
+          "name": "﹒staff﹒chat",
+          "type": "text"
+        },
+        {
+          "name": "for-owners-only",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "•                 Logs channel♡.-------------------------",
+      "channels": [
+        {
+          "name": "╭・applications",
+          "type": "text"
+        },
+        {
+          "name": "│・channels",
+          "type": "text"
+        },
+        {
+          "name": "│・discord-automod",
+          "type": "text"
+        },
+        {
+          "name": "│・emojis",
+          "type": "text"
+        },
+        {
+          "name": "│・events",
+          "type": "text"
+        },
+        {
+          "name": "│・invites",
+          "type": "text"
+        },
+        {
+          "name": "│・messages",
+          "type": "text"
+        },
+        {
+          "name": "│・polls",
+          "type": "text"
+        },
+        {
+          "name": "│・roles",
+          "type": "text"
+        },
+        {
+          "name": "│・stage",
+          "type": "text"
+        },
+        {
+          "name": "│・server",
+          "type": "text"
+        },
+        {
+          "name": "│・stickers",
+          "type": "text"
+        },
+        {
+          "name": "│・soundboard",
+          "type": "text"
+        },
+        {
+          "name": "│・threads",
+          "type": "text"
+        },
+        {
+          "name": "│・users",
+          "type": "text"
+        },
+        {
+          "name": "│・voice",
+          "type": "text"
+        },
+        {
+          "name": "│・webhooks",
+          "type": "text"
+        },
+        {
+          "name": "╰・moderation",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "BITZXIER-LOGS",
+      "channels": [
+        {
+          "name": "bitzxier-voicelog",
+          "type": "text",
+          "topic": "This channel logs voice-related events."
+        },
+        {
+          "name": "bitzxier-channellog",
+          "type": "text",
+          "topic": "This channel logs channel-related events."
+        },
+        {
+          "name": "bitzxier-rolelog",
+          "type": "text",
+          "topic": "This channel logs role-related events."
+        },
+        {
+          "name": "bitzxier-modlog",
+          "type": "text",
+          "topic": "This channel logs moderation events."
+        },
+        {
+          "name": "bitzxier-msglog",
+          "type": "text",
+          "topic": "This channel logs message events."
+        },
+        {
+          "name": "bitzxier-memberlog",
+          "type": "text",
+          "topic": "This channel logs member-related events."
+        }
+      ]
+    },
+    {
+      "name": "Setup",
+      "channels": [
+        {
+          "name": "setup",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "roles": []
+}

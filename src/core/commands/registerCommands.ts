@@ -28,7 +28,8 @@ import { embedCommand } from "../../modules/embeds/commands/embed.js";
 import { rollCommand } from "../../modules/utility/commands/roll.js";
 import { rpsCommand } from "../../modules/utility/commands/rps.js";
 import { reverseCommand } from "../../modules/utility/commands/reverse.js";
-import { serverManagerCommand } from "../../modules/servermanager/commands/server.js";
+import { serverBuilder, studioLibrary } from "../../modules/studio/index.js";
+import { exportCommand } from "../../modules/studio/commands/export.js";
 
 export const registry = new CommandRegistry();
 
@@ -73,7 +74,9 @@ export function registerCommands(): void {
   add(memberCountCommand, "Utility");
   add(embedCommand, "Utility");
   add(reverseCommand, "Utility");
-  add(serverManagerCommand, "Utility");
+  add(serverBuilder, "Utility");
+  add(studioLibrary, "Utility");
+  add(exportCommand, "Utility");
 
   console.log(`🌌 Registered ${registry.getAll().length} commands.`);
 }

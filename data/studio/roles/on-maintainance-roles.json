@@ -1,0 +1,1130 @@
+{
+  "schema": 1,
+  "kind": "roles",
+  "id": "on-maintainance-roles-1798460389141",
+  "name": "ON MAINTAINANCE Roles",
+  "vibe": "Exported",
+  "accent": "#5b6cff",
+  "categories": [],
+  "roles": [
+    {
+      "name": "♡. Ownerzzz . ‹𝟹",
+      "colorHex": "#86caf7",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1721826619031505"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "♡. Kriti . ‹𝟹",
+      "colorHex": "#3498db",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1721807559716807"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "♡. Peace . ‹𝟹",
+      "colorHex": "#42a4e3",
+      "hoist": true,
+      "mentionable": true,
+      "permissionBitfields": [
+        "1721807559716807"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "♡. Yasir . ‹𝟹",
+      "colorHex": "#55aee8",
+      "hoist": true,
+      "mentionable": true,
+      "permissionBitfields": [
+        "1721826619162615"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "OWN.EXE",
+      "hoist": false,
+      "mentionable": true,
+      "permissionBitfields": [
+        "1032"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "</>",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8935411320040"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Muted",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ".os",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Tryna Bypass Bitch",
+      "colorHex": "#2ecc71",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "General secretary",
+      "colorHex": "#040404",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "7456054874341185"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "!",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "♡",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Bitzxier Impenetrable Power",
+      "colorHex": "#07ff00",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "4 bots",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Real Ones",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "++",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "dsc.gg/blvck",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": ">.<",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "══════ ⋆ Colour Roles ⋆ ══════",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 1 ♡ ˚.",
+      "colorHex": "#ff1e8a",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 2 ♡ ˚.",
+      "colorHex": "#23252b",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 3 ♡ ˚.",
+      "colorHex": "#a838ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 4 ♡ ˚.",
+      "colorHex": "#2ee58e",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 5 ♡ ˚.",
+      "colorHex": "#ffb81c",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 6 ♡ ˚.",
+      "colorHex": "#1ce5d4",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 7. ♡ ˚.",
+      "colorHex": "#e63939",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 8. ♡ ˚.",
+      "colorHex": "#2b8cff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 9. ♡ ˚.",
+      "colorHex": "#f384f3",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 10. ♡ ˚.",
+      "colorHex": "#5cc8ff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 11. ♡ ˚.",
+      "colorHex": "#f2f4f8",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Hex 12. ♡ ˚.",
+      "colorHex": "#ff5c8a",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    lord",
+      "colorHex": "#000406",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    owner",
+      "colorHex": "#f6f1f1",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    girl owner",
+      "colorHex": "#ad6cf3",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Co Own",
+      "colorHex": "#0f0e0e",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Girl Co Own",
+      "colorHex": "#fd3ca9",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    found",
+      "colorHex": "#88f5f9",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Girl found",
+      "colorHex": "#f32280",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    co found",
+      "colorHex": "#992d22",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    girl co found",
+      "colorHex": "#e67e22",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Delicate",
+      "colorHex": "#c32f51",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Administration",
+      "colorHex": "#5f06b4",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1721826619162615"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Head Management",
+      "colorHex": "#e74c3c",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Management",
+      "colorHex": "#f1c40f",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Girl Management",
+      "colorHex": "#e83f58",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Head Admin",
+      "colorHex": "#f3d664",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Admin",
+      "colorHex": "#fd71d3",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Girl Admin",
+      "colorHex": "#0f0f0f",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Head Mod",
+      "colorHex": "#f1c40f",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Girl Mod",
+      "colorHex": "#ad1457",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Moderators",
+      "colorHex": "#9b59b6",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Head Staff",
+      "colorHex": "#e74c3c",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Staff",
+      "colorHex": "#6c6af1",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    trial staff",
+      "colorHex": "#51e76e",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹑♡﹐Spacial Friends",
+      "colorHex": "#f1c40f",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹒↺﹒Vip'z",
+      "colorHex": "#f1c40f",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "・AURA ♡",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Royals",
+      "colorHex": "#7c1c1e",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Prince",
+      "colorHex": "#9b59b6",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "🎀 ♡🎈",
+      "colorHex": "#3498db",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹑♡﹐Verified Girls",
+      "colorHex": "#e91e63",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "◞    Princess",
+      "colorHex": "#b006ef",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "♡. APSARAZ . ‹𝟹",
+      "colorHex": "#c72b85",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1720707884371521"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "☁️ ‧₊˚ cloud puff ˚₊‧ ☁️",
+      "colorHex": "#e0ffff",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "🎀 ‧₊˚ ribbon ˚₊‧ 🎀",
+      "colorHex": "#f4c2c2",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "🍓 ‧₊˚ strawberry milk ˚₊‧ 🍓",
+      "colorHex": "#ff8da1",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "✿ ‧₊˚ daisy ˚₊‧ ✿",
+      "colorHex": "#7c1c1e",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "═══════ ⋆ Main Roles ⋆ ═══════",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "⊹﹒Family﹐ 𝜗𝜚",
+      "colorHex": "#1abc9c",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "70506183427137"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "⊹﹒Bots﹐ 𝜗𝜚",
+      "colorHex": "#11806a",
+      "hoist": true,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "═══════ ⋆ Perms Roles ⋆ ═══════",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒ticket Admins",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "2222085119528513"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒ticket.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒Nick.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "67108864"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒Attach.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "49152"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒vc.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "281475009217280"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒ping.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "131072"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒Emoji.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "137439215680"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒msg.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "274877908992"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒audit.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "128"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹢﹒mute.exe",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1099511627776"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "· 🧋Artist . ♡ ˚.",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "══════ ⋆ Status ⋆ ══════",
+      "colorHex": "#f0f6fa",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "broken﹒⊹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Single﹒⊹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Taken﹒⊹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "═══════ ⋆ Age Group ⋆ ════════",
+      "colorHex": "#f5f8fa",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "18+﹐ꜝ﹒",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "18-﹐ꜝ﹒",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "════════ ⋆ Gender ⋆ ════════",
+      "colorHex": "#e3e9ec",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹒✦﹐she / her",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "﹒✦﹐he / him",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "═══════ ⋆ Ping Roles ⋆ ═══════",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "〝﹒chat revival Ping﹐⁞ ﹒",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "〝﹒vc revival Ping﹐⁞ ﹒",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "〝﹒ Ping﹐⁞ ﹒",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "═══════ ⋆ lvl Roles ⋆ ════════",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Lvl 50 . ‹𝟹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Lvl 40 . ‹𝟹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Lvl 30 . ‹𝟹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Lvl 20 . ‹𝟹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Lvl 10 . ‹𝟹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Lvl 5 . ‹𝟹",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Tournament Access",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "0"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Perms",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "1721826619162615"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    },
+    {
+      "name": "Prismo",
+      "hoist": false,
+      "mentionable": false,
+      "permissionBitfields": [
+        "8"
+      ],
+      "color": "#99AAB5",
+      "permissions": []
+    }
+  ]
+}
